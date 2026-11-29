@@ -20,7 +20,7 @@
 | 2 | [**Customer Profiling & Email Campaign**](./Customer_Profiling_Email_Campaign) | Which customers are most likely to respond to email marketing? | 7 pivot tables and 7 combo charts segmenting by age, lifestyle, zip code, family, car, and sports interest |
 | 3 | [**Municipality Development Analysis**](./Municipality_Development_Analysis) | How do Philippine municipalities compare on development? | 14 pivot tables across 5 dimensions: talent, population, infrastructure, business, digital readiness |
 | 4 | [**Online Learning Challenges Survey**](./Online_Learning_Challenges_Survey) | What challenges did college students face in online learning during COVID-19? | Descriptive statistics, Likert-scale interpretation, slicers by course and year level |
-| 5 | [**Humanitarian Activities COVID-19 Dashboard**](./Humanitarian_Activities_COVID19_Dashboard) | Who did what, where, during the COVID-19 response? | 795-activity **3W (Who-What-Where) tracker**, 8 slicers, cascading dropdowns, and a concept paper |
+| 5 | [**Humanitarian Activities COVID-19 Dashboard**](./Humanitarian_Activities_COVID19_Dashboard) | Who did what, where, during the COVID-19 response? | 794-activity **3W (Who-What-Where) tracker**, 8 slicers, cascading dropdowns, and a concept paper |
 
 ## 🖼️ Dashboard Gallery
 
