@@ -8,6 +8,8 @@
 
 🎓 **Certificates:** [Data Analyst Pathway](./Certificates/Data%20Analyst%20Pathway.pdf) · [Data Associate Pathway](./Certificates/Data%20Associate%20Pathway.pdf)
 
+![COVID-19 Humanitarian Activities Dashboard](docs/covid19-humanitarian-3w-dashboard.png)
+
 ---
 
 ## 🗂️ Projects
@@ -19,6 +21,33 @@
 | 3 | [**Municipality Development Analysis**](./Municipality_Development_Analysis) | How do Philippine municipalities compare on development? | 14 pivot tables across 5 dimensions: talent, population, infrastructure, business, digital readiness |
 | 4 | [**Online Learning Challenges Survey**](./Online_Learning_Challenges_Survey) | What challenges did college students face in online learning during COVID-19? | Descriptive statistics, Likert-scale interpretation, slicers by course and year level |
 | 5 | [**Humanitarian Activities COVID-19 Dashboard**](./Humanitarian_Activities_COVID19_Dashboard) | Who did what, where, during the COVID-19 response? | 795-activity **3W (Who-What-Where) tracker**, 8 slicers, cascading dropdowns, and a concept paper |
+
+## 🖼️ Dashboard Gallery
+
+### 1. QR Code Marketing Dashboard
+![QR Code Marketing Dashboard](docs/qr-code-marketing-dashboard.png)
+
+### 2. Customer Profiling & Email Campaign
+<details>
+<summary>Click to view the full insights sheet</summary>
+
+![Customer Profiling Insights](docs/customer-profiling-insights.png)
+
+</details>
+
+### 3. Municipality Development Analysis
+![Guimaras Provincial Dashboard](docs/municipality-development-dashboard.png)
+
+### 4. Online Learning Challenges Survey
+![Online Learning Survey Charts](docs/online-learning-survey-charts.png)
+
+### 5. Humanitarian Activities COVID-19 Dashboard
+<details>
+<summary>Click to view the full dashboard</summary>
+
+![COVID-19 Humanitarian 3W Dashboard](docs/covid19-humanitarian-3w-dashboard.png)
+
+</details>
 
 ## 🧰 Excel Skills Demonstrated
 
